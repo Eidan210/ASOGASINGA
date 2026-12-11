@@ -1,11 +1,32 @@
-# ASOGASINGA — base de datos para una asociación ganadera
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="ASOGASINGA" width="100%"/>
+</a>
+
+<br/>
+
+![MySQL](https://img.shields.io/badge/MySQL-8-3F6212?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-procedimientos_·_triggers_·_eventos-3F6212?style=for-the-badge)
+![DBeaver](https://img.shields.io/badge/DBeaver-CE-3F6212?style=for-the-badge&logo=dbeaver&logoColor=white)
+
+**Base de datos MySQL para una asociación ganadera.**<br/>
+Procedimientos, funciones, triggers, eventos y usuarios por rol.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Base de datos **MySQL** para una asociación ganadera ficticia (ASOGASINGA): socios, fincas, ganado, vacunación, producción de leche, alimentación y empleados. Además del esquema relacional incluye **procedimientos almacenados**, **funciones**, **usuarios con privilegios por rol**, **triggers** de validación y auditoría, y **eventos programados**. Es el taller práctico del curso de Bases de Datos Avanzadas de Campuslands.
-
-![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-procedimientos_·_triggers_·_eventos-336791?style=flat-square)
-![DBeaver](https://img.shields.io/badge/DBeaver-CE-382923?style=flat-square&logo=dbeaver&logoColor=white)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/ASOGASINGA?style=flat-square&label=último%20commit)
 
 ```mermaid
 erDiagram
@@ -128,6 +149,7 @@ mysql -u root -p < 5_Triggers_Eventos.sql
 - **Aplicar el principio de mínimo privilegio:** cada usuario recibe solo `SELECT`, `INSERT`, `UPDATE` o `EXECUTE` sobre lo que su rol necesita.
 - **Respetar el orden de dependencias:** tablas antes que llaves foráneas, y procedimientos antes que los `GRANT EXECUTE`.
 
----
-
-Desarrollado por **Eidan Alexander Carreño Cuadros** ([@Eidan210](https://github.com/Eidan210)) · Campuslands.
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño Cuadros</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · Campuslands · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
