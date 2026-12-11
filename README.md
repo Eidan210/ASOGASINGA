@@ -84,6 +84,11 @@ Una asociación ganadera necesita llevar en un solo lugar a sus socios, sus finc
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Tablas, procedimientos, seguridad por rol y triggers con eventos" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Esquema relacional de 12 tablas:** socios, municipios, fincas, tipos de ganado, ganado, veterinarios, vacunas, vacunación, producción de leche, empleados, alimentos y alimentación. Incluye datos de ejemplo.
 - **4 procedimientos almacenados** con validaciones:
   - `sp_RegistrarProduccionLeche`: solo hembras de tipo lechero, por código de arete.
@@ -98,6 +103,8 @@ Una asociación ganadera necesita llevar en un solo lugar a sus socios, sus finc
   - `usuario_rrhh`: solo empleados y salarios.
 - **4 triggers:** peso biológico válido (1-1500 kg) al insertar y al actualizar, auditoría automática de los aumentos de salario y bloqueo de revacunación antes de 30 días.
 - **2 eventos programados:** depuración mensual de la auditoría de salarios con más de 6 meses (con bitácora) y cierre semanal de la producción de leche por finca.
+
+</details>
 
 ## Evidencias
 
@@ -140,6 +147,8 @@ mysql -u root -p < 5_Triggers_Eventos.sql
 | `3_Funciones.sql` | 4 funciones con pruebas |
 | `4_Usuarios_Privilegios.sql` | 4 usuarios y sus `GRANT` |
 | `5_Triggers_Eventos.sql` | Tablas de auditoría, 4 triggers y 2 eventos |
+
+<img src="docs/assets/flow.svg" alt="Orden de ejecución: estructura, procedimientos, funciones, usuarios, triggers y eventos" width="100%"/>
 
 ## Aprendizajes
 
